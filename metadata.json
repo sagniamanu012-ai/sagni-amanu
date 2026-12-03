@@ -1,0 +1,8 @@
+{
+  "name": "Remix 2 የባለሙያዎች የስታንዳርድ መመዝገቢያ — CRRSA ወረዳ 02",
+  "description": "የልደታ ክፍለ ከተማ ወረዳ 02 የሲቪል ምዝገባ እና የነዋሪነት አገልግሎት ፅ/ቤት የኩነት ቡድን የባለሙያዎች ስታንዳርድ መመዝገቢያ እና ካስኬድ ዕቅድ መከታተያ",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
